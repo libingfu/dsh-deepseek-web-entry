@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "DeepSeek Web entry",
+    "description": "Adds a DeepSeek Web button to the session header. Clicking it opens chat.deepseek.com in a Browser tab in the right sidebar; clicking again in the same session returns to that page instead of opening a duplicate tab. It only opens the website: it does not route any DSH model request there, and opening it does not count toward DSH/API usage. The website uses its own account, quota and limits, governed by DeepSeek. The entry needs a session header and the right-sidebar Browser (available by default in DSH Desktop). Chat history stays on the website and is not added to the DSH conversation. The site may show a “使用环境异常” notice in the sidebar webview; close it to reach the login page."
+  }
+}

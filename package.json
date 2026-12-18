@@ -1,0 +1,55 @@
+{
+  "name": "dsh-deepseek-web-entry",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Adds a DeepSeek Web entry to the DSH session header that opens chat.deepseek.com in the right sidebar.",
+  "license": "MIT",
+  "author": "libingfu",
+  "homepage": "https://github.com/libingfu/dsh-deepseek-web-entry#readme",
+  "bugs": {
+    "url": "https://github.com/libingfu/dsh-deepseek-web-entry/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/libingfu/dsh-deepseek-web-entry.git"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh-plugin",
+    "deepseek",
+    "cordis"
+  ],
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "README.md",
+    "README.zh.md",
+    "icon.svg",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-locale"
+      ]
+    }
+  },
+  "engines": {
+    "dsh": "^0.3.0-rc.3"
+  }
+}
